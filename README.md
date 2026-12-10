@@ -25,3 +25,4 @@ Puis ouvrir http://localhost:8080 (serveur : db).
     docker compose down 
 ## Endpoints 
 - GET /salles : liste des salles 
+- POST /reservations : creer une reservation 
