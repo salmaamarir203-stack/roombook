@@ -22,4 +22,6 @@ Puis ouvrir http://localhost:8080 (serveur : db).
 
 ## Arret
 
-    docker compose down
+    docker compose down 
+## Endpoints 
+- GET /salles : liste des salles 
