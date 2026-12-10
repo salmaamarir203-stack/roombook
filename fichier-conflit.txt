@@ -1,1 +1,3 @@
-Base 
+Ligne modifiee par B 
+Ligne modifiee par A 
+
